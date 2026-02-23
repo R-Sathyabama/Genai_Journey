@@ -410,15 +410,3 @@ If this project helped you, please give it a **star** ⭐
 
 Built with ❤️ using n8n + Google News RSS
 
----
-
-## 📸 Screenshots
-
-> Add your newsletter screenshots here after testing!
-
-```
-screenshots/
-  english-newsletter.png
-  tamil-newsletter.png
-  slack-reply.png
-```
